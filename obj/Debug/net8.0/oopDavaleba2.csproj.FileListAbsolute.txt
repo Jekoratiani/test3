@@ -1,0 +1,14 @@
+C:\Users\jekor\source\repos\oopDavaleba2\oopDavaleba2\bin\Debug\net8.0\oopDavaleba2.exe
+C:\Users\jekor\source\repos\oopDavaleba2\oopDavaleba2\bin\Debug\net8.0\oopDavaleba2.deps.json
+C:\Users\jekor\source\repos\oopDavaleba2\oopDavaleba2\bin\Debug\net8.0\oopDavaleba2.runtimeconfig.json
+C:\Users\jekor\source\repos\oopDavaleba2\oopDavaleba2\bin\Debug\net8.0\oopDavaleba2.dll
+C:\Users\jekor\source\repos\oopDavaleba2\oopDavaleba2\bin\Debug\net8.0\oopDavaleba2.pdb
+C:\Users\jekor\source\repos\oopDavaleba2\oopDavaleba2\obj\Debug\net8.0\oopDavaleba2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jekor\source\repos\oopDavaleba2\oopDavaleba2\obj\Debug\net8.0\oopDavaleba2.AssemblyInfoInputs.cache
+C:\Users\jekor\source\repos\oopDavaleba2\oopDavaleba2\obj\Debug\net8.0\oopDavaleba2.AssemblyInfo.cs
+C:\Users\jekor\source\repos\oopDavaleba2\oopDavaleba2\obj\Debug\net8.0\oopDavaleba2.csproj.CoreCompileInputs.cache
+C:\Users\jekor\source\repos\oopDavaleba2\oopDavaleba2\obj\Debug\net8.0\oopDavaleba2.dll
+C:\Users\jekor\source\repos\oopDavaleba2\oopDavaleba2\obj\Debug\net8.0\refint\oopDavaleba2.dll
+C:\Users\jekor\source\repos\oopDavaleba2\oopDavaleba2\obj\Debug\net8.0\oopDavaleba2.pdb
+C:\Users\jekor\source\repos\oopDavaleba2\oopDavaleba2\obj\Debug\net8.0\oopDavaleba2.genruntimeconfig.cache
+C:\Users\jekor\source\repos\oopDavaleba2\oopDavaleba2\obj\Debug\net8.0\ref\oopDavaleba2.dll
